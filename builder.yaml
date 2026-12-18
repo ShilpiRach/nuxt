@@ -1,0 +1,10 @@
+components:
+  - name: web
+    role: web
+    platform: nodejs
+    platformVersion: "24"
+    path: /
+    run:
+      port: 3000
+      start: NITRO_HOST=0.0.0.0 NITRO_PORT=3000 node .output/server/index.mjs
+      healthCheckPath: /api/health
